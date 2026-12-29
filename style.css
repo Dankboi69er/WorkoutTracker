@@ -44,3 +44,33 @@
 @media(max-width:360px){.exercise-row .thumb{display:none}.exercise-row .info-button{width:40px;height:40px}}
 
 .listrow, .sessionline, .info-button, .set-entry{touch-action:manipulation;-webkit-tap-highlight-color:transparent}.listrow:active,.sessionline:active,.set-entry:active{background:#e8f0e88a}.text-btn:disabled{opacity:.45}
+/* Plan editor and calendar */
+.field,.inline-btns>*{min-width:0}
+label.field{font-size:14px;font-weight:650}
+.field input,.field select,.field textarea{min-width:0;max-width:100%;font-weight:400}
+.field textarea{font:inherit;padding:12px;resize:vertical;border:1px solid #bbc9be;border-radius:12px}
+.field input[type=date]{appearance:none;min-width:0}
+.days,.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+.days label{position:relative;cursor:pointer}
+.days input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0}
+.days span,.cal button{display:grid;place-items:center;height:39px;border-radius:11px;font-weight:600;font-size:14px}
+.days span{background:var(--soft)}
+.days input:checked+span,.cal button.finished{background:var(--accent);color:white}
+.days input:focus-visible+span,.cal button.picked{outline:2px solid var(--dark);outline-offset:1px}
+.cal button.scheduled{background:var(--soft);box-shadow:inset 0 0 0 1px #88aa91}
+.cal button.partial{background:#ffedc7;color:#734914}
+.cal small{color:var(--muted);padding:6px 0}
+.legend{display:flex;justify-content:space-around;flex-wrap:wrap;gap:5px;margin:12px 0 0;color:var(--muted);font-size:12px}
+.legend span:first-child{color:var(--accent)}
+.legend span:nth-child(2){color:#956717}
+.card:has(.cal) .text-btn{font-size:26px;width:44px}
+summary{cursor:pointer;font-weight:650;color:var(--accent);padding:10px 0}
+.modal details.section{border-top:1px solid var(--line);margin-top:12px;padding-top:6px}
+h1,h2,h3,.grow,.sub,.small,.set-entry{overflow-wrap:anywhere}
+.rpe-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.rpe-grid button{padding:0}
+.weekgroup>h2{margin:4px 0 10px}
+#restslot{position:sticky;z-index:4;top:calc(6px + env(safe-area-inset-top))}
+#restslot:empty{display:none}
+.modal-back{padding-top:env(safe-area-inset-top)}
+@media(max-width:380px){.cal button{height:34px}.legend{font-size:11px}.modal{padding-left:14px;padding-right:14px}}
