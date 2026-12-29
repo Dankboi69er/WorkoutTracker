@@ -88,3 +88,16 @@ h1,h2,h3,.grow,.sub,.small,.set-entry{overflow-wrap:anywhere}
 .modal .row,.page .row{flex-wrap:wrap}.row .grow{min-width:90px}
 h1,h2,h3,strong,p,button{overflow-wrap:anywhere}.modal input[type=checkbox]{width:20px;height:20px}
 #weightchart{height:auto;aspect-ratio:660/260}
+.freq,.weeks,.duration{display:grid;gap:8px;margin:12px 0;grid-template-columns:repeat(7,minmax(0,1fr))}
+.freqBtn{border-radius:10px;background:white;border:1px solid var(--line);font-weight:700;height:44px;padding:0}
+.freqBtn[aria-pressed=true]{background:var(--dark);color:white}
+.weeks{grid-template-columns:repeat(3,minmax(0,1fr))}
+.duration{grid-template-columns:1fr 1fr}
+.duration .field,.weeks .field{margin:0;min-width:0}
+:is(.modal,.card,.page)>.text-btn:not(.backrow){display:inline-flex;align-items:center;min-height:42px;padding:8px 12px;border-radius:10px;background:var(--soft);margin:6px 7px 4px 0;font-size:14px}
+.modal>.row>.text-btn,.card>.row>.text-btn{padding:8px;min-height:42px}
+.modal .btn.block+.text-btn{margin-top:12px}
+.modal .listrow .grow{flex:1}
+.modal .row:has(>.listrow){display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center}
+.modal .row>.listrow .grow{min-width:0}
+@media(max-width:360px){.freq{gap:4px}.weeks{grid-template-columns:1fr 1fr}}

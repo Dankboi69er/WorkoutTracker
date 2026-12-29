@@ -1,6 +1,6 @@
 # Workout Tracker
 
-Plan workouts, record sets and track progress. Start with the included six-week full-body programme or create your own.
+Plan workouts, record sets and track progress. Choose a six-week bodyweight or dumbbell and band programme or create your own.
 
 **[Open Workout Tracker](https://dankboi69er.github.io/WorkoutTracker/)**
 
