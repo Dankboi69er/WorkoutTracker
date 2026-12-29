@@ -1,6 +1,6 @@
 # Workout Tracker
 
-A six-week resistance training plan and workout log. Three workouts per week, with exercise demonstrations and personal progress tracking.
+Plan workouts, record sets and track progress. Start with the included six-week full-body programme or create your own.
 
 **[Open Workout Tracker](https://dankboi69er.github.io/WorkoutTracker/)**
 
