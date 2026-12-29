@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "id": "starter",
+  "revision": 1,
+  "name": "Two-day starter",
+  "weeks": 2,
+  "days": [
+    {
+      "week": 1,
+      "day": 0,
+      "rpe": 6,
+      "items": [
+        {
+          "move": "squat",
+          "sets": 2,
+          "target": 8
+        },
+        {
+          "move": "push",
+          "sets": 2,
+          "target": 8
+        },
+        {
+          "move": "bridge",
+          "sets": 2,
+          "target": 8
+        }
+      ]
+    },
+    {
+      "week": 1,
+      "day": 1,
+      "rpe": 6,
+      "items": [
+        {
+          "move": "lunge",
+          "sets": 2,
+          "target": 8
+        },
+        {
+          "move": "row",
+          "sets": 2,
+          "target": 8
+        },
+        {
+          "move": "bird",
+          "sets": 2,
+          "target": 8
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "day": 0,
+      "rpe": 7,
+      "items": [
+        {
+          "move": "squat",
+          "sets": 2,
+          "target": 8
+        },
+        {
+          "move": "push",
+          "sets": 2,
+          "target": 8
+        },
+        {
+          "move": "bridge",
+          "sets": 2,
+          "target": 8
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "day": 1,
+      "rpe": 7,
+      "items": [
+        {
+          "move": "lunge",
+          "sets": 2,
+          "target": 8
+        },
+        {
+          "move": "row",
+          "sets": 2,
+          "target": 8
+        },
+        {
+          "move": "bird",
+          "sets": 2,
+          "target": 8
+        }
+      ]
+    }
+  ]
+}
