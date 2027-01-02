@@ -1,6 +1,6 @@
 'use strict'
-// Replace this placeholder once before publishing the connected build.
-const endpoint='https://YOUR-NUC.YOUR-TAILNET.ts.net'
+// Workout Tracker public API on the NUC.
+const endpoint='https://nuc-server.tail550a7b.ts.net'
 const guestKey='six-weeks-v1',sessionKey='tracker.account.161'
 let account=readSession161()
 window.trackerKey=account?'tracker.profile.'+account.id:guestKey

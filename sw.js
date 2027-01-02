@@ -1,5 +1,5 @@
-const CACHE='workout-tracker-v1.6.2';
-const FILES=['./','./index.html','./style.css?v=1.6.2','./account.js?v=1.6.2','./app.js?v=1.6.2','./manifest.webmanifest','./assets/icon-192.png','./assets/icon-512.png','./assets/mascot-1.webp','./assets/mascot-2.webp','./assets/mascot-3.webp','./assets/mascot-4.webp','./assets/mascot-5.webp','./assets/mascot-6.webp','./assets/mascot-7.webp','./assets/mascot-8.webp','./assets/mascot-9.webp','./assets/mascot-10.webp'];
+const CACHE='workout-tracker-v1.6.2-connection-fix';
+const FILES=['./','./index.html','./style.css?v=1.6.2','./account.js?v=1.6.2.1','./app.js?v=1.6.2','./manifest.webmanifest','./assets/icon-192.png','./assets/icon-512.png','./assets/mascot-1.webp','./assets/mascot-2.webp','./assets/mascot-3.webp','./assets/mascot-4.webp','./assets/mascot-5.webp','./assets/mascot-6.webp','./assets/mascot-7.webp','./assets/mascot-8.webp','./assets/mascot-9.webp','./assets/mascot-10.webp'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('six-weeks-')||k.startsWith('workout-tracker-'))&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{
