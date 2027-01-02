@@ -110,3 +110,32 @@ progress{display:block;accent-color:#23896d;width:100%;height:8px;margin-top:8px
 .modal details{padding:12px 0;border-bottom:1px solid #8883}.modal summary{font-weight:600;cursor:pointer}.modal svg g{cursor:pointer}
 
 .loads16{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.loads16 button{padding:9px 12px;border-radius:10px;background:#e8efe9;color:#194e40}.row.between{flex-wrap:wrap;gap:8px}#syncStatus:empty{display:none}
+
+/* Friends and milestones */
+.doors17{display:grid;grid-template-columns:1fr 1.25fr;gap:9px;margin:16px 0}
+.doors17 button{display:flex;justify-content:space-between;align-items:center;gap:5px;min-height:49px;background:var(--soft);color:var(--dark);font-weight:700;font-size:14px;border-radius:13px;padding:10px;overflow-wrap:anywhere}
+.doors17 button:first-child{background:var(--dark);color:white}
+[data-unread]{position:relative}
+[data-unread]:after{content:attr(data-unread);position:absolute;right:12%;top:0;border-radius:30px;padding:3px 6px;background:#a63d28;color:white;font-size:11px;font-weight:bold;line-height:1.2}
+#friendLink17[data-unread]:after{right:4px;top:-6px}
+.find17,.who17,.toggle17,.win17{display:flex;align-items:center;gap:12px;margin:12px 0}
+.find17 input{border-radius:12px;background:white;border:1px solid #bbc9be;padding:12px;width:0;flex:1;min-height:48px}
+.find17 .btn{white-space:nowrap}
+.friend17{width:100%;text-align:left}
+.who17{text-align:left;min-width:0;flex:1;margin:5px 0;overflow-wrap:anywhere}
+.avatar17{flex:none;display:grid;place-items:center;border-radius:50%;width:44px;height:44px;background:#dfead6;color:#174739;font-size:19px;font-weight:750;object-fit:cover}
+.win17{background:#113d35;color:white;padding:20px 16px;border-radius:16px}
+.win17 svg{flex:none;color:#ecce7b}
+.win17 strong{display:block;font-size:19px;line-height:1.25;letter-spacing:-.4px}
+.win17 strong+strong{margin-top:6px;font-size:15px;color:#dfefc6}
+.react17{border:1px solid var(--line);color:var(--dark);font-weight:700;border-radius:22px;min-height:42px;padding:8px 15px}
+.react17[aria-pressed=true]{background:#d8edb8;border-color:#abc88c}
+.day17{padding:13px 0;border-bottom:1px solid var(--line)}
+.day17 p:not(.small){margin-top:10px}
+.toggle17{min-height:46px;font-weight:650}
+.toggle17 input{width:21px;height:21px;accent-color:var(--accent)}
+.notice17{color:#963d27;font-size:14px;overflow-wrap:anywhere}
+.notice17:empty{display:none}
+.modal .row:has(#metric17)>.field{min-width:0;flex:1}
+.modal #metric17,.modal #span17{min-width:0}
+#profilePhoto17+label input{max-width:100%;min-width:0}

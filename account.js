@@ -1,5 +1,5 @@
 'use strict'
-// Workout Tracker public API on the NUC.
+// Public workout API
 const endpoint='https://nuc-server.tail550a7b.ts.net'
 const guestKey='six-weeks-v1',sessionKey='tracker.account.161'
 let account=readSession161()
@@ -46,7 +46,7 @@ async function sync161(manual=false){
  if(!raw)throw Error('Missing local data. Sign in again.')
  const remote=await rpc('pull',{rev:m.rev})
  guard161()
- announcement=remote.notice
+ announcement=remote.notice;window.badge17?.(remote.unread||0)
  if(localStorage.getItem(trackerKey)!==raw||m.rev!==meta().rev)throw Error('Changes pending')
  if(remote.rev!==m.rev){
  if(JSON.stringify(remote.body)===raw){
@@ -117,7 +117,7 @@ async function signout161(){
  if(meta().dirty){await sync161();if(meta().dirty){syncMessage('Unsynced changes are preserved. Sync successfully before signing out.');return}}
  busy161=true
  try{guard161();await rpc('logout')}catch(e){if(!confirm('Server sign-out unavailable. Clear this device anyway?')){busy161=false;return}}
- guard161();finishTransfer162();readBlocked=true;sessionStorage.removeItem('recovery.'+account.id);localStorage.removeItem(sessionKey);localStorage.removeItem(trackerKey);localStorage.removeItem(metaKey);location.reload()
+ guard161();await window.detach17?.();finishTransfer162();readBlocked=true;sessionStorage.removeItem('recovery.'+account.id);localStorage.removeItem(sessionKey);localStorage.removeItem(trackerKey);localStorage.removeItem(metaKey);location.reload()
 }
 
 addEventListener('online',()=>sync161())
@@ -144,7 +144,7 @@ async function downloadRemote161(){
 }
 
 function privacy162(){
- openModal('Privacy',note15('Creating or signing into an empty account automatically transfers this browser’s workout history, programmes, goals, bodyweight, notes and settings. Existing accounts with records keep their own history. Signed-in changes sync automatically. Guest use stays on this device.')+note15('The app operator can view, export and correct records. Contact the operator to request deletion. The server keeps seven rotating backup copies and up to 90 days of activity logs. Sign out on shared devices.')+btn('Back','accountPanel()'))
+ openModal('Privacy',note15('Creating or signing into an empty account automatically transfers this browser’s workout history, programmes, goals, bodyweight, notes and settings. Existing accounts with records keep their own history. Signed-in changes sync automatically. Guest use stays on this device.')+note15('The app operator can view, export and correct records. Accepted friends can see your display name and photo. Choose what training results to share in Friends. Optional phone alerts use your browser’s push service. Contact the operator to request deletion. The server keeps seven rotating backup copies and up to 90 days of activity logs. Sign out on shared devices.')+btn('Back','accountPanel()'))
 }
 function recovery162(){
  const k='recovery.'+account.id

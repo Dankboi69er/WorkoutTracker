@@ -18,7 +18,13 @@ Plan workouts, record sets and track progress. Choose a six-week bodyweight or d
 
 Open the app from your home screen once while connected to the internet to prepare it for offline use. Guest records stay on the device. Create an account from Settings on your original device to transfer your workouts automatically. Signing into an empty account does the same. Signing into a populated account keeps guest history separate. Save your recovery code in Account before closing the tab. Offline changes sync on reconnection. If two devices change the same account offline, download both versions in Account before choosing one. Export your results as a CSV in Settings whenever you need a copy.
 
-## v1.6.2
+## v1.7
+
+Open Progress → Friends to connect by username. My profile controls sharing with accepted friends. By default they see achievements, your active programme name and built-in exercise results. Switch to achievements only or profile only at any time. Select a friend to see shared history and compare daily results. Tap Cheer again to remove it.
+
+Enable optional phone alerts in Friends → Notifications on each device. Pick a local time for reminders on planned workout days. Revisit this setting after travelling to update the time zone. Delivery requires a connection, browser permission and a supported push service.
+
+Achievements recognise full workouts, programme weeks, training goals and programme completion. Earlier sessions count towards milestones without replaying old notifications.
 
 Publish the extracted files at the existing Pages path. Keep the same browser and site data. CSV export provides a readable log, not a restorable backup.
 
