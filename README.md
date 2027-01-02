@@ -16,9 +16,9 @@ Plan workouts, record sets and track progress. Choose a six-week bodyweight or d
 2. Tap the three-dot menu, then Install app or Add to Home screen.
 3. Confirm the installation.
 
-Open the app from your home screen once while connected to the internet to prepare it for offline use. Workout records are stored locally on that device. Export your results as a CSV in Settings whenever you need a copy.
+Open the app from your home screen once while connected to the internet to prepare it for offline use. Guest records stay on the device. Create an account from Settings on your original device to transfer your workouts automatically. Signing into an empty account does the same. Signing into a populated account keeps guest history separate. Save your recovery code in Account before closing the tab. Offline changes sync on reconnection. If two devices change the same account offline, download both versions in Account before choosing one. Export your results as a CSV in Settings whenever you need a copy.
 
-## v1.6.1
+## v1.6.2
 
 Publish the extracted files at the existing Pages path. Keep the same browser and site data. CSV export provides a readable log, not a restorable backup.
 
